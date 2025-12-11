@@ -1,0 +1,18 @@
+create database air;
+use air;
+create table users(Username varchar(15), Pwd varchar(15), Admin char(1), User_id int(4));
+insert into users values('Admin1','Admin1', 'y',0001);
+insert into users values('Admin2','Admin2','y',0002);
+insert into users values('Admin3','Admin3','y',0003);
+insert into users values('sample','sample','n',2347);
+insert into users values('arun','abcd','n',1532);
+insert into users values('Emma','pqrs','n',1873);
+insert into users values('John','hello@1234','n',2124);
+insert into users values('meera','Rose24','n',3225);
+create table flights(F_id char(6) primary key, F_dept_time char(5), F_arr_time char(5), F_destination char(10), F_status char(12),Price int(5));
+insert into flights values('ab1234','03:00','09:30','Singapore','delayed',11700);
+insert into flights values('cd5678','04:00','11:00','Moscow','on time',98000);
+insert into flights values('pq7843','05:30','13:45','Shanghai','delayed',25500);
+insert into flights values('cd6418','09:00','18:00','London','cancelled',54200);
+insert into flights values('xy8519','11:30','15:45','Dubai','on time',22500);
+insert into flights values('pq3752','14:30','19:00','Maldives','cancelled',11200);
